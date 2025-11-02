@@ -20,7 +20,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     // Handle image upload
     $image = '';
     if (isset($_FILES['image']) && $_FILES['image']['error'] == 0) {
-        $image = basename($_FILES['image']['name']);
+        $image = time() . '_' . basename($_FILES['image']['name']);
         $target = "uploads/" . $image;
         move_uploaded_file($_FILES['image']['tmp_name'], $target);
     }
@@ -73,3 +73,5 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         <button type="submit" class="btn btn-success">Insert Post</button>
     </form>
 </div>
+</body>
+</html>

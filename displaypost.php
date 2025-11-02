@@ -58,3 +58,5 @@ $result = $conn->query($sql);
         <div class="alert alert-warning">No posts found.</div>
     <?php endif; ?>
 </div>
+</body>
+</html>
